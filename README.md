@@ -1,4 +1,4 @@
-# 👋 Hi, I'm Sharupan
+# 👋 Hi, I'm Mahenthiran Sharupan
 
 🎓 Computing & Information Systems Student | 🎬 Video Editor | 💻 Tech Enthusiast  
 
