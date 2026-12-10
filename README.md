@@ -10,7 +10,7 @@ AI-powered research for companies listed on the Colombo Stock Exchange. Three AI
 
 ### [Uni Deliver](https://github.com/UniDeliver/uni-deliver) · community project (ongoing)
 A food ordering and delivery app for students and the community around Pambahinna and Balangoda, Sri Lanka. It moves an existing WhatsApp-based delivery service onto a mobile app with an admin dashboard. Built by a 6-person team with a real community partner (Uni Delivery), as part of IS5109 IS Project for Community at Sabaragamuwa University of Sri Lanka.
-**My role:** I lead the admin dashboard. I designed its wireframes, report metrics and order/cash-on-delivery reconciliation rules, and built the Next.js overview, orders, reports and feedback pages, plus the feedback API, audit log and report endpoint.
+**My role:** I work on the admin dashboard. I designed its wireframes, report metrics and order/cash-on-delivery reconciliation rules, and built the Next.js overview, orders, reports and feedback pages, plus the feedback API, audit log and report endpoint.
 `TypeScript` `Next.js` `Node.js` `Express` `MongoDB` `React Native` `zod`
 
 ### [EDIFX Studios website](https://github.com/Sharupan-M/edifx-website) · [Live site](https://www.mredifx.com)
