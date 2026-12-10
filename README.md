@@ -8,7 +8,7 @@ Computing & Information Systems student from Sri Lanka, building full-stack web 
 AI-powered research for companies listed on the Colombo Stock Exchange. Three AI agents (Bull Analyst, Bear Analyst and Judge) debate a company's financials, using ratios calculated in Python, and produce a balanced research report.
 `Python` `FastAPI` `Pydantic` `Pandas` `SQLAlchemy` `Google Gemini` `Pytest`
 
-### [TrackoBus](https://github.com/TrackoBus) · final-year capstone project
+### [TrackoBus](https://github.com/TrackoBus) · capstone project
 A crowdsourced, real-time bus tracking platform for Sri Lankan public transport. Commuters share their location while travelling, so others can see live bus positions and ETAs without any hardware on the bus. The platform includes anti-spoofing checks, backup rider failover and a rewards system for people who share.
 **My role:** I built the web admin console UI: the login page, dashboard layout and navigation, the route management table with Colombo route data, the settings page, and the add-route form with waypoints along the route.
 `React` `Leaflet` `Firebase Auth` `Spring Boot` `PostgreSQL/PostGIS` `Redis` `React Native`
