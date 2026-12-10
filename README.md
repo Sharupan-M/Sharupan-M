@@ -1,25 +1,30 @@
-# 👋 Hi, I'm Mahenthiran Sharupan
+# Hi, I'm Mahenthiran Sharupan
 
-🎓 Computing & Information Systems Student | 🎬 Video Editor | 💻 Tech Enthusiast  
+Computing & Information Systems student from Sri Lanka, building full-stack web apps and AI-powered tools. I also run **[MR. Edifx Studios](https://www.mredifx.com)**, a freelance video production brand.
 
----
+## Featured projects
 
-## 🚀 About Me
-- 🌍 From Sri Lanka  
-- 📚 Interested in **Web Development, Artificial Intelligence, Databases, Java, and Video Editing**  
-- 🎥 Running **MR. Edifx Studios** – freelance video editing brand, creating real estate, vehicle, and marketing videos  
-- 🌱 Currently learning **Git, GitHub, and Web Development**  
+### [InvestMind AI](https://github.com/Sharupan-M/InvestMind-AI)
+AI-powered research for companies listed on the Colombo Stock Exchange. Three AI agents (Bull Analyst, Bear Analyst and Judge) debate a company's financials, using ratios calculated in Python, and produce a balanced research report.
+`Python` `FastAPI` `Pydantic` `Pandas` `SQLAlchemy` `Google Gemini` `Pytest`
 
----
+### [EDIFX Studios website](https://github.com/Sharupan-M/edifx-website) · [Live site](https://www.mredifx.com)
+A cinematic, responsive website for my video production studio, with parallax storytelling, a video portfolio, service pages, a blog and SEO.
+`Next.js` `TypeScript` `React` `Tailwind CSS` `Vercel`
 
-## 🛠️ Skills & Tools
-- **Languages & Tech:** Java ☕ | HTML | CSS | MySQL | Git  
-- **Editing Tools:** Premiere Pro | DaVinci Resolve | After Effects  
-- **Other:** Photoshop  
+## Tech stack
 
----
-## 📫 Connect With Me
-- 📧 Email: *mahenthiransharupan13@gmail.com*  
----
+- **Languages:** Python, TypeScript, JavaScript, Java, SQL, HTML, CSS
+- **Frameworks & libraries:** FastAPI, Next.js, React, Tailwind CSS, Pandas, Pydantic
+- **Databases:** MySQL, SQLite (SQLAlchemy)
+- **Tools:** Git, GitHub, Pytest, Vercel
+- **Creative:** Premiere Pro, DaVinci Resolve, After Effects, Photoshop
 
-✨ *“Striving to grow one project at a time.”*
+## Currently
+
+- Building the InvestMind AI backend and multi-agent analysis pipeline
+- Learning more about AI agents, APIs and testing
+
+## Connect
+
+- Website: [mredifx.com](https://www.mredifx.com)
